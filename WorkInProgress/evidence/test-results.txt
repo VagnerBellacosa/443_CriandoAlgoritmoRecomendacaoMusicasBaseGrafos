@@ -1,0 +1,11 @@
+test_cold_start (test_reference.RecommendationTests.test_cold_start) ... ok
+test_exclusion (test_reference.RecommendationTests.test_exclusion) ... ok
+test_integrity (test_reference.RecommendationTests.test_integrity) ... ok
+test_limit (test_reference.RecommendationTests.test_limit) ... ok
+test_rank (test_reference.RecommendationTests.test_rank) ... ok
+test_unknown (test_reference.RecommendationTests.test_unknown) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.004s
+
+OK

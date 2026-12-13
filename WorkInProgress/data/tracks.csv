@@ -1,0 +1,9 @@
+id,title,artist_id,genre_id
+t1,Boot Sequence,a1,g1
+t2,Midnight Loop,a1,g1
+t3,COBOL Symphony,a2,g1
+t4,Binary Moon,a3,g2
+t5,Kernel Blues,a4,g3
+t6,Digital Horizon,a3,g2
+t7,Reboot Anthem,a2,g1
+t8,Jazz Transaction,a4,g3
